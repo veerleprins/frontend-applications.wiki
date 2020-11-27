@@ -8,7 +8,7 @@ First, the courses [Functional Programming](https://github.com/veerleprins/funct
 ### Introduction
 In addition to the assessment of the CMD teachers ([@cmda-tt](https://github.com/cmda-tt)), the work that is made will also be viewed by the clients. The clients are **Xander van Uffelen**, **Serena Frijters** and **Joris Tieleman** on behalf of the Dutch daily newspaper '*De Volkskrant*'. The [Case page](https://github.com/veerleprins/frontend-applications/wiki/Case) contains more information about the client and this case.    
 
-For this assignment, use will be made of the public [datasets]() of the RDW that *De Volkskrant* has provided. With these datasets, different visualizations will be made based on the main question below:   
+For this assignment, use will be made of the public [datasets](https://opendata.rdw.nl/browse?category=Parkeren&provenance=official) of the RDW that *De Volkskrant* has provided. With these datasets, different visualizations will be made based on the main question below:   
 
 **What about parking an electric car in the Netherlands?**    
 
