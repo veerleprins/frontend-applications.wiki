@@ -1,0 +1,3 @@
+Before I started with React I did a little research on how to use React. This can be read on [this page](). After this research I decided to use the functional components with Hooks in React. One of the reasons for this was that I once worked with classes (and therefore OOP) in a backend language and that it seemed interesting to learn something new by getting started with Hooks.
+
+## Getting started
