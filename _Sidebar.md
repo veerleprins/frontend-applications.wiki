@@ -12,7 +12,7 @@
 
 [:black_square_button: Frameworks](https://github.com/veerleprins/frontend-applications/wiki/Frameworks)   
 
-[:cyclone: React](https://github.com/veerleprins/frontend-applications/wiki/React)
+[:cyclone: Working with React](https://github.com/veerleprins/frontend-applications/wiki/React)
 
 [:arrow_down: Collect the Data in React](https://github.com/veerleprins/frontend-applications/wiki/Collect-the-Data-in-React)    
 
