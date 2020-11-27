@@ -1,4 +1,4 @@
-Before we can start working with a framework, it is important to know what frameworks actually are.
+Before we can start working with a framework, it is important to know what frameworks actually are and what the pros & cons are of these frameworks.
 
 ## What are JavaScript frameworks?
 To explain what a framework is, Scott Morris in [this article](https://skillcrush.com/blog/what-is-a-javascript-framework/) wrote a good metaphor to explain what frameworks do in JavaScript. He wrote that coding in frameworks can be compared to building a house:    
