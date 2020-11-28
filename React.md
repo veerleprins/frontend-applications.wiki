@@ -112,4 +112,4 @@ ReactDOM.render(
 ```
 
 #### Hooks
-In *function components*, the state is slightly different. The idea still remains that you let the component update itself when necessary, but **hooks** are used here. The first hook that is important for changing a state is the *useState()* hook. The useState() hook is a function used to store the state in a variable and gives a function in which this state can be changed. This is similar to the this.setState() in the class clause, except that useState hook does not concatenate the old value and the new value.    
+In *function components*, the state is slightly different. The idea still remains that you let the component update itself when necessary, but **hooks** are used here. The first hook that is important for changing a state is the *useState()* hook. The useState() hook is a function used to store the state in a variable and gives a function in which this state can be changed. This is similar to the this.setState() in the class clause, except that useState hook does not concatenate the old value and the new value ([Source](https://reactjs.org/docs/hooks-intro.html)).
