@@ -26,7 +26,8 @@ The **Atomic Web Design** literally means that you create a structure based on b
 My folder structure is shown below as a screenshot:
 <img width="214" alt="Screenshot of my folder structure in my code editor" src="https://user-images.githubusercontent.com/35265583/101364282-acce7100-38a2-11eb-8705-d328a1554708.png">
 
-Later on I also started using modules and images and I also made separate folders for this. For example, my total folder structure can be seen below:
+Later on I also started using modules and images and I also made separate folders for this. For example, my total folder structure can be seen below:   
+
 <img width="214" alt="Screenshot of my folder structure at the end of the project within my code editor" src="https://user-images.githubusercontent.com/35265583/101364844-531a7680-38a3-11eb-9dd5-ce6a9bca9e5c.png">
 
 ## Delete unnecessary files
