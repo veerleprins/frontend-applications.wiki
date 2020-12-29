@@ -1,23 +1,25 @@
-To use React, it is important to know how React is constructed and which code can be used.    
+Based on the pros and cons of the different frameworks that I have mentioned on [this page](https://github.com/veerleprins/frontend-applications/wiki/Frameworks), I decided to start using React. But to use React, it is important to know how React is constructed and which code can be used.    
 
-<!-- ## How to code in React -->
+## What is React?
 React is a library based on **components**. According to [freecodecamp](https://www.freecodecamp.org/news/react-components-jsx-props-for-beginners/) *components* are independent, reusable pieces of code that can divide the **User Interface** into smaller parts. These '*smaller parts*' are for example paragraphs, articles, buttons or headings.    
 
-Before we can look at the structure of components, it is important to know what **JSX** is. *JSX* stands for **J**ava**S**cript **X**ML and looks like a combination of JavaScript and HTML ([Source](https://stackoverflow.com/questions/39461805/what-does-jsx-stand-for), [Source](https://reactjs.org/docs/introducing-jsx.html)) :      
-
-```JSX
-const paragraph = <p>Hello there, this is JSX!</p>;
-```
-
-Although JSX does not necessarily have to be used within React, I will work with it myself and will also use it in the examples below. JSX also ensures that you no longer have to worry about loose JavaScript and HTML files.
-
-## Structure of Components
+## How to write components?
 Within React we can code a component in two ways: Using **functional components** (also known as Stateless components) or **class components** (also known as Stateful components). Both types of components do have a number of points that correspond. For example, both include:
 * A name of the component with a capital letter.
 * Curly braces in which the code is written.
 * Props (this is the abbreviation for *properties*) that are included.
 
-But the way we tell React which one to use differs.
+But the way we tell React which one to use differs. But before we can look at the code structure of these specific components, it is important to know what **JSX** is. 
+
+### JSX
+*JSX* stands for **J**ava**S**cript **X**ML and looks like a combination of JavaScript and HTML ([Source](https://stackoverflow.com/questions/39461805/what-does-jsx-stand-for), [Source](https://reactjs.org/docs/introducing-jsx.html)) :      
+
+```JSX
+const paragraph = <p> Hello there, this is JSX! </p>;
+const button = <button> This is a button. </button>;
+```
+
+We use JSX to create the elements on the User Interface and inject javascript values so that our components can become dynamic. Although JSX does not necessarily have to be used within React, I will work with it myself and will also use it in the examples below. JSX also ensures that you no longer have to worry about loose JavaScript and HTML files.
 
 ### Class components
 The structure of a *class component* starts with indicating to React that it is a class component. We do this by putting the keyword '*class*' before the name of the component. We also put '*extends React.Component*' between the name of the component and the curly braces:    
@@ -73,10 +75,11 @@ const App = ({ name }) => {
 }
 ```  
 
-## Lifecycle methods
+## What are Lifecycle methods?
 **Lifecycle methods** are a cycle of events that take place from the beginning of the component to the end of a component ([Source](https://programmingwithmosh.com/javascript/react-lifecycle-methods/#:~:text=What%20are%20React%20lifecycle%20methods,birth%2C%20growth%2C%20and%20death.)). First, lifecycle methods could only be used using the class components. But since React version 16.8, we can also access lifecycle methods through **hooks** when we write functional components([Source](https://stackoverflow.com/questions/44506207/reactjs-lifecycle-method-inside-a-function-component)). First I will explain how lifecycle methods work within class components and then explain that hooks 'hook' into the lifecycle methods within the functional components.
 
 ### Lifecycle methods within classes
+#### render()
 Several standard life cycle methods are known in React classes. The most important and only required life cycle method is: **render()**. This method ensures that all elements are *rendered* to the User Interface. This is also where JSX is written in the code ([Source](https://medium.com/how-to-react/react-life-cycle-methods-with-examples-2bdb7465332b)):    
 ```javascript
 class Title extends React.Component {
@@ -86,8 +89,9 @@ class Title extends React.Component {
     )
   }
 }
-```
+```    
 
+#### constructor()
 There is also the **constructor()**. This method is called once when the component is started. In the constructor you use *'state'* which is an object in which values from the props are stored. States can be used to make the component reusable and updating without calling it every second. We create this state object by equating ```this.state``` with an object in which values are stored ([Source](https://medium.com/how-to-react/react-life-cycle-methods-with-examples-2bdb7465332b)):
 ```javascript
 class Title extends React.Component {
@@ -105,23 +109,49 @@ class Title extends React.Component {
 }
 ```
 
-The last three, but most commonly used life cycle methods are: **componentDidMount()**, **componentDidUpdate()** and **componentWillUnmount()** ([Source](https://medium.com/better-programming/react-component-lifecycle-methods-with-react-hooks-efcd04987805)).
+#### componentDidMount(), componentDidUpdate() and componentWillUnmount()
+Then there are the most commonly used life cycle methods:
+**componentDidMount()**, **componentDidUpdate()** and **componentWillUnmount()** ([Source](https://medium.com/better-programming/react-component-lifecycle-methods-with-react-hooks-efcd04987805)).
+```javascript
+class Title extends React.Component {
+  constructor (props) {
+    super(props)
+    this.state = {
+      name: "Isabelle"
+    }
+  }
 
+  componentDidMount() {
+  }
+
+  componentDidUpdate() {
+  }
+
+  componentWillUnmount() {
+  }
+  
+  render {
+    return (
+        <h1>Welcome to the page, { this.state.name }</h1>
+    )
+  }
+}
+```
 
 
 ### Hooks within functional components
 As I mentioned, since version 16.8 we can 'hook' into the lifecycle methods in functional components by using **hooks**. According to React's documentation, hooks are:
-*"Functions within functional components that allow you to 'hook into' React's status and life-cycle methods."* ([Source](https://reactjs.org/docs/hooks-overview.html)). For this reason, hooks can also only be used within functional components.    
+*"Functions within functional components that allow you to 'hook into' React's status and life-cycle methods."* ([Source](https://reactjs.org/docs/hooks-overview.html)). For this reason, hooks can only be used within functional components.    
 
-Like the lifecycle methods, there are a number of fixed hooks available in React, but you can also write your own. The built-in hooks are: **useState()** and **useEffect()**.
+Like the original lifecycle methods, there are a number of fixed hooks available in React, but you can also write your own. The built-in hooks are: **useState()** and **useEffect()**. I will briefly explain what *useEffect()* and *useState()* are.
 
-
-
-
+#### useState()
 
 
+#### useEffect()
 
 
+## Which type of component am I going to use?
 
 
 
