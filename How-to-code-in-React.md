@@ -48,35 +48,33 @@ class App extends React.Component {
 Compared to class components, it is easier to tell React that we want to use a functional component. We do this by writing the functional component like a normal function: We do this by putting the keyword '*function*' before the name of the component. Behind the name of the component there are brackets where, just like with a normal function, variables can be added:    
 
 ```javascript
+// Old way:
 function App () {
   return <h1>This is the title of the page!</h1>
 }
-```
-Or in the ES6 way:    
 
-```javascript
+// Or ES6 way:
 const App = () => {
   return <h1>This is the title of the page!</h1>
 }
-```    
+```
 
 We can make this functional component dynamic and reusable by providing props. We do this by adding props in the brackets:    
 
 ```javascript
+// Old way:
 function App (props) {
   return <h1>This is the title of the page! Your name is: { props.name }</h1>
 }
-```
-Or in the ES6 way in which the properties are extracted:  
 
-```javascript
+// Or extracting the properties in ES6 way:
 const App = ({ name }) => {
   return <h1>This is the title of the page! Your name is: { name }</h1>
 }
-```  
+```
 
-## What are Lifecycle methods?
-**Lifecycle methods** are a cycle of events that take place from the beginning of the component to the end of a component ([Source](https://programmingwithmosh.com/javascript/react-lifecycle-methods/#:~:text=What%20are%20React%20lifecycle%20methods,birth%2C%20growth%2C%20and%20death.)). First, lifecycle methods could only be used using the class components. But since React version 16.8, we can also access lifecycle methods through **hooks** when we write functional components([Source](https://stackoverflow.com/questions/44506207/reactjs-lifecycle-method-inside-a-function-component)). First I will explain how lifecycle methods work within class components and then explain that hooks 'hook' into the lifecycle methods within the functional components.
+## What are life cycle methods?
+**Life cycle methods** are a cycle of events that take place from the beginning of the component to the end of a component ([Source](https://programmingwithmosh.com/javascript/react-lifecycle-methods/#:~:text=What%20are%20React%20lifecycle%20methods,birth%2C%20growth%2C%20and%20death.)). First, life cycle methods could only be used using the class components. But since React version 16.8, we can also access life cycle methods through **hooks** when we write functional components([Source](https://stackoverflow.com/questions/44506207/reactjs-lifecycle-method-inside-a-function-component)). First I will explain how life cycle methods work within class components and then explain that hooks 'hook' into the life cycle methods within the functional components.
 
 ### Lifecycle methods within classes
 #### render()
@@ -91,8 +89,8 @@ class Title extends React.Component {
 }
 ```    
 
-#### constructor()
-There is also the **constructor()**. This method is called once when the component is started. In the constructor you use *'state'* which is an object in which values from the props are stored. States can be used to make the component reusable and updating without calling it every second. We create this state object by equating ```this.state``` with an object in which values are stored ([Source](https://medium.com/how-to-react/react-life-cycle-methods-with-examples-2bdb7465332b)):
+#### constructor() and state
+There is also the **constructor()**. This method is called once when the component is started. In the constructor you use *'state'* which is an object in which values from the props are stored. States can be used to make the component reusable and updating without calling it every second. We create this state object by equating ```this.state``` with an object in which values are stored ([Source](https://medium.com/how-to-react/react-life-cycle-methods-with-examples-2bdb7465332b), [Source](https://reactjs.org/docs/state-and-lifecycle.html)):
 ```javascript
 class Title extends React.Component {
   constructor (props) {
@@ -129,7 +127,7 @@ class Title extends React.Component {
 
   componentWillUnmount() {
   }
-  
+
   render {
     return (
         <h1>Welcome to the page, { this.state.name }</h1>
@@ -140,18 +138,41 @@ class Title extends React.Component {
 
 
 ### Hooks within functional components
-As I mentioned, since version 16.8 we can 'hook' into the lifecycle methods in functional components by using **hooks**. According to React's documentation, hooks are:
-*"Functions within functional components that allow you to 'hook into' React's status and life-cycle methods."* ([Source](https://reactjs.org/docs/hooks-overview.html)). For this reason, hooks can only be used within functional components.    
+As I mentioned, since version 16.8 we can use **hooks** within functional components. According to [React's documentation](https://reactjs.org/docs/hooks-overview.html), hooks are:
+> *Functions within functional components that allow you to 'hook into' React's status and life-cycle methods.*.
 
-Like the original lifecycle methods, there are a number of fixed hooks available in React, but you can also write your own. The built-in hooks are: **useState()** and **useEffect()**. I will briefly explain what *useEffect()* and *useState()* are.
+So, we can use life cycle methods within functional components through *hooks*. For this reason, hooks can only be used within functional components.    
 
-#### useState()
+Like the original life cycle methods, there are a number of fixed hooks available in React, but you can also write your own. Examples of built-in hooks are: **useState()** and **useEffect()**. I will briefly explain what *useEffect()* and *useState()* are.
 
+#### States within useState()
+For class components we create a state by using the keyword ``` this``` inside the *constructor*. With hooks, on the other hand, we don't have to use *this*, just create a state directly in the component and store it as some sort of array:
+```javascript
+import React, { useState } from 'react';
+
+function Person () {
+  const [age, setAge] = useState(0);
+}
+```
+
+What is actually happening here is the following:    
+First, the useState hook must be **imported** to use states. Then we create a state using **useState()** and set the starting value equal to the number **0**. Finally we store it in a variable, in our case that is **age** (but this might as well have been called count or num) and we get a function that can update the variable age. In our case, this function is called **setAge**.     
+This is similar to the this.setState() in the class clause, except that useState hook does not concatenate the old value and the new value ([Source](https://reactjs.org/docs/hooks-intro.html)). 
+The advantage of this variable is that it can also be used outside of the component, while normally variables disappear from a function. ([Source](https://reactjs.org/docs/hooks-state.html)).    
+
+And of course multiple states can also be created:
+```javascript
+import React, { useState } from 'react';
+
+function Person () {
+  const [age, setAge] = useState(0);
+  const [height, setHeight] = useState(0);
+  const [color, setColor] = useState("Blue");
+}
+```
 
 #### useEffect()
 
-
-## Which type of component am I going to use?
 
 
 
@@ -160,8 +181,3 @@ Like the original lifecycle methods, there are a number of fixed hooks available
 
 <!-- #### Lifecycle methods in class components
 The first lifecycle method we already encounter in the example from above is the **render()**. This method ensures that everything returned by the component can be rendered. In the example above, you can see that the render() method is used to call and render, among other things, the class component App. Furthermore, the class components has other lifecycle methods such as **componentDidMount()**, **componentDidUpdate()** and **componentWillUnmount()**. We use these other lifecycle methods to, for example, update the component when a prop changes ([Source](https://programmingwithmosh.com/javascript/react-lifecycle-methods/#:~:text=What%20are%20React%20lifecycle%20methods,birth%2C%20growth%2C%20and%20death.), [Source](https://reactjs.org/docs/state-and-lifecycle.html)). This makes the class component reusable and self-contained. -->
-
-
-
-
-<!-- In *function components*, the state is slightly different. The idea still remains that you let the component update itself when necessary, but **hooks** are used here. The first hook that is important for changing a state is the *useState()* hook. The useState() hook is a function used to store the state in a variable and gives a function in which this state can be changed. This is similar to the this.setState() in the class clause, except that useState hook does not concatenate the old value and the new value ([Source](https://reactjs.org/docs/hooks-intro.html)). -->
