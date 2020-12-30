@@ -14,7 +14,7 @@
 
 [:cyclone: How to code in React](https://github.com/veerleprins/frontend-applications/wiki/How-to-code-in-React)    
 
-[:computer: Getting started in React](https://github.com/veerleprins/frontend-applications/wiki/Using-React)
+[:computer: Getting started in React](https://github.com/veerleprins/frontend-applications/wiki/Getting-started-in-React)
 
 [:arrow_down: Collect the Data in React](https://github.com/veerleprins/frontend-applications/wiki/Collect-the-Data-in-React)    
 
