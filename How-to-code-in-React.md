@@ -1,5 +1,16 @@
 Based on the pros and cons of the different frameworks that I have mentioned on [this page](https://github.com/veerleprins/frontend-applications/wiki/Frameworks), I decided to start using React. But to use React, it is important to know how React is constructed and which code can be used.    
 
+Jump to:
+* [What is React?](https://github.com/veerleprins/frontend-applications/wiki/How-to-code-in-React#what-is-react) 
+* [How to write components?](https://github.com/veerleprins/frontend-applications/wiki/How-to-code-in-React#how-to-write-components)
+  * [JSX](https://github.com/veerleprins/frontend-applications/wiki/How-to-code-in-React#jsx)
+  * [Class components](https://github.com/veerleprins/frontend-applications/wiki/How-to-code-in-React#class-components)
+  * [Functional components](https://github.com/veerleprins/frontend-applications/wiki/How-to-code-in-React#functional-components)
+* [What are life cycle methods?](https://github.com/veerleprins/frontend-applications/wiki/How-to-code-in-React#what-are-life-cycle-methods)
+  * [Life cycle methods within classes](https://github.com/veerleprins/frontend-applications/wiki/How-to-code-in-React#life-cycle-methods-within-classes)
+  * [Hooks within functional components](https://github.com/veerleprins/frontend-applications/wiki/How-to-code-in-React#hooks-within-functional-components)
+
+
 ## What is React?
 React is a library based on **components**. According to [freecodecamp](https://www.freecodecamp.org/news/react-components-jsx-props-for-beginners/) *components* are independent, reusable pieces of code that can divide the **User Interface** into smaller parts. These '*smaller parts*' are for example paragraphs, articles, buttons or headings.    
 
@@ -76,7 +87,7 @@ const App = ({ name }) => {
 ## What are life cycle methods?
 **Life cycle methods** are a cycle of events that take place from the beginning of the component to the end of a component ([Source](https://programmingwithmosh.com/javascript/react-lifecycle-methods/#:~:text=What%20are%20React%20lifecycle%20methods,birth%2C%20growth%2C%20and%20death.)). First, life cycle methods could only be used using the class components. But since React version 16.8, we can also access life cycle methods through **hooks** when we write functional components([Source](https://stackoverflow.com/questions/44506207/reactjs-lifecycle-method-inside-a-function-component)). First I will explain how life cycle methods work within class components and then explain that hooks 'hook' into the life cycle methods within the functional components.
 
-### Lifecycle methods within classes
+### Life cycle methods within classes
 #### render()
 Several standard life cycle methods are known in React classes. The most important and only required life cycle method is: **render()**. This method ensures that all elements are *rendered* to the User Interface. This is also where JSX is written in the code ([Source](https://medium.com/how-to-react/react-life-cycle-methods-with-examples-2bdb7465332b)):    
 ```javascript
@@ -107,33 +118,79 @@ class Title extends React.Component {
 }
 ```
 
-#### componentDidMount(), componentDidUpdate() and componentWillUnmount()
-Then there are the most commonly used life cycle methods:
-**componentDidMount()**, **componentDidUpdate()** and **componentWillUnmount()** ([Source](https://medium.com/better-programming/react-component-lifecycle-methods-with-react-hooks-efcd04987805)).
+#### componentDidMount() and setState
+The **componentDidMount()** is a life cycle method that is only called by React when all elements on the page have already been rendered for the first time correctly. This method is the perfect place to fetch APIs and call the *this.setState()* to pass the data to the page after fetching ([Source](https://www.codingame.com/playgrounds/8747/react-lifecycle-methods-render-and-componentdidmount)). Below is an example of componentDidMount when we fetch the data and change the state with ```this.setState()``` ([Source](https://www.pluralsight.com/guides/fetching-data-updating-state-react-class)):
 ```javascript
-class Title extends React.Component {
-  constructor (props) {
-    super(props)
-    this.state = {
-      name: "Isabelle"
-    }
-  }
+componentDidMount() {
+  // Fetching the movies:
+  fetch('https://some-api.com/movies')
+    .then((response) => response.json())
+    .then(movies => {
+      // Storing the movies in the state:
+      this.setState({ allMovies: movies });
+    })
+}
+```
 
-  componentDidMount() {
-  }
+#### componentDidUpdate()
+The **componentDidUpdate()** method is called for the first time when a change has taken place and the page has already been rendered. This method can also be useful when a fetch to an API has to be done again (for example with a life update of a specific dataset). It is important to write an if else condition in this because otherwise an infinite loop will be created and a re-rendering. The latter in particular ensures that the user may experience delays or a site that does not work properly ([Source](https://reactjs.org/docs/react-component.html#constructor)):
 
-  componentDidUpdate() {
-  }
-
-  componentWillUnmount() {
-  }
-
-  render {
-    return (
-        <h1>Welcome to the page, { this.state.name }</h1>
-    )
+```javascript
+componentDidUpdate(prevState) {
+  if (this.state.allMovies !== prevState.allMovies) {
+    console.log('The movies state has changed.)
   }
 }
+```
+
+#### componentWillUnmount()
+The **componentWillUnmount()** method is called immediately when a component needs to be removed from the DOM. A ```setState``` in a componentWillUnmount() therefore has no reason: the component is never reloaded once it has been removed from the DOM ([Source](https://www.nicesnippets.com/blog/what-is-componentwillunmount-in-reactjs-with-example), [Source](https://www.geeksforgeeks.org/reactjs-componentwillunmount-method/)):
+
+```javascript
+import React from 'react'; 
+class Paragraph extends React.Component {   
+  render() { 
+    return <p>This is a simple paragraph.</p>; 
+  }
+
+  componentWillUnmount() { 
+    console.log('This component is going to be unmounted.'); 
+  }  
+} 
+  
+export default class App extends React.Component { 
+  state = { shown: true }; 
+  deleteText = () => { 
+    this.setState({ shown: false }); 
+  }; 
+  
+  render() { 
+    let text; 
+    if (this.state.shown) { 
+      text = <Paragraph />; 
+    } 
+    return ( 
+      <> 
+        <h1>This is the title of the page</h1>
+        {text} 
+        <button onClick={this.deleteText}> 
+          Delete
+        </button> 
+      </> 
+    ); 
+  } 
+} 
+```
+First, the output will be ( Note: The **[ ]** represent a button. ):
+```
+This is the title of the page
+This is a simple paragraph.
+[ Delete ]
+```
+But after the button is pressed ( Note: The **[ ]** represent a button. ):
+```
+This is the title of the page
+[ Delete ]
 ```
 
 
@@ -172,12 +229,35 @@ function Person () {
 ```
 
 #### useEffect()
+The **useEffect()** hook is actually a combination of *componentDidMount()*, *componentDidUpdate()* and *componentWillUnmount()* together.   
 
+With the class variant you have a *componentDidMount* and *componentDidUpdate* that in some cases can provide exactly the same code. Sometimes you want something to happen both after the first rendering and after the update. With class components, this can only be done by publishing code. Due to *useEffect()* in functional components, this is no longer necessary ([Source](https://reactjs.org/docs/hooks-effect.html)):    
 
+```javascript
+import React, { useState, useEffect } from 'react';
 
+const Count = () => {
+  const [num, setNum] = useState(0);
 
+  useEffect(() => {    
+    console.log(`You clicked ${num} times`);  
+  });
 
+  return (
+    <>
+      <p>You clicked {count} times</p>
+      <button onClick={() => setCount(count - 1)}>
+        Click me
+      </button>
+    </>
+  );
+}
+```
+In the case of this Count component, it would be nonsense to re-render the useEffect every time it is not needed. This can be solved by filling in the following:    
 
-
-<!-- #### Lifecycle methods in class components
-The first lifecycle method we already encounter in the example from above is the **render()**. This method ensures that everything returned by the component can be rendered. In the example above, you can see that the render() method is used to call and render, among other things, the class component App. Furthermore, the class components has other lifecycle methods such as **componentDidMount()**, **componentDidUpdate()** and **componentWillUnmount()**. We use these other lifecycle methods to, for example, update the component when a prop changes ([Source](https://programmingwithmosh.com/javascript/react-lifecycle-methods/#:~:text=What%20are%20React%20lifecycle%20methods,birth%2C%20growth%2C%20and%20death.), [Source](https://reactjs.org/docs/state-and-lifecycle.html)). This makes the class component reusable and self-contained. -->
+```javascript
+  useEffect(() => {    
+    console.log(`You clicked ${num} times`);  
+  }, [num]);
+```
+By passing ```num``` as an option, we ensure that the page is only rendered again if num changes.
