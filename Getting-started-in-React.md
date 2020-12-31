@@ -2,6 +2,12 @@ Before I started with React I did a research on how to code in React. This can b
 
 After this research I decided to use the **functional components** with **Hooks** in React. One of the reasons for this was that I once worked with classes (and therefore OOP) in a backend language and that it seemed interesting to learn something new by getting started with Hooks. My teacher [Laurens](https://github.com/Razpudding) also indicated that it is good to work with Hooks as this would be more in line with the earlier Functional Programming course that I followed.
 
+Jump to:
+* [Getting started](https://github.com/veerleprins/frontend-applications/wiki/Getting-started-in-React#getting-started)
+* [Structuring folders](https://github.com/veerleprins/frontend-applications/wiki/Getting-started-in-React#structuring-folders)
+* [Delete unnecessary files](https://github.com/veerleprins/frontend-applications/wiki/Getting-started-in-React#delete-unnecessary-files)
+* [Creating test components](https://github.com/veerleprins/frontend-applications/wiki/Getting-started-in-React#creating-test-components)
+
 ## Getting started
 But now the big question was of course: How do I start starting a React application. First, I started watching movies online to see what React Hooks are and how to start starting my own React project ([Source](https://www.youtube.com/watch?v=MRIMT0xPXFI&ab_channel=CodeDripbyAaronJack)). After this I looked at the React documentation. The React documentation lists several ways how React can be used:
 * Not using a set of programming tools by implementing React in a <script></script> tag.
@@ -39,7 +45,7 @@ Manifest: Line: 1, column: 1, Syntax error on Chrome browser
 ```
 At first I had no idea what this meant or how to fix it. By searching online, I found out through [StackOverflow - Manifest line 1 column 1 syntax error on chrome browser](https://stackoverflow.com/questions/57423244/manifest-line-1-column-1-syntax-error-on-chrome-browser) that this had to do with the manifest.json file that I also deleted because I thought it could be deleted in my code. With the help of StackOverflow I then retrieved the manifest.json file and I did not get this error anymore. Now I could finally start coding and fetching the data.    
 
-## Creating components
+## Creating test components
 To test if I understood how React worked, I decided to write a component for the page title and a component for a simple button. First I wrote the title component in another file that I had stored in my 'atoms' folder within the src folder:
 ```javascript
 import React from 'react';
