@@ -1,4 +1,4 @@
-Before I started with React I did a little research on how to code in React. This can be read on [this page](https://github.com/veerleprins/frontend-applications/wiki/React).    
+Before I started with React I did a research on how to code in React. This can be read on this page: [Wiki - How to code in React](https://github.com/veerleprins/frontend-applications/wiki/How-to-code-in-React).    
 
 After this research I decided to use the **functional components** with **Hooks** in React. One of the reasons for this was that I once worked with classes (and therefore OOP) in a backend language and that it seemed interesting to learn something new by getting started with Hooks. My teacher [Laurens](https://github.com/Razpudding) also indicated that it is good to work with Hooks as this would be more in line with the earlier Functional Programming course that I followed.
 
@@ -37,4 +37,45 @@ After structuring my folders I started deleting all unnecessary files and code. 
 ```
 Manifest: Line: 1, column: 1, Syntax error on Chrome browser
 ```
-At first I had no idea what this meant or how to fix it. By searching online, I found out through [StackOverflow - Manifest line 1 column 1 syntax error on chrome browser](https://stackoverflow.com/questions/57423244/manifest-line-1-column-1-syntax-error-on-chrome-browser) that this had to do with the manifest.json file that I also deleted because I thought it could be deleted in my code. With the help of StackOverflow I then retrieved the manifest.json file and I did not get this error anymore. Now I could finally start coding and fetching the data.
+At first I had no idea what this meant or how to fix it. By searching online, I found out through [StackOverflow - Manifest line 1 column 1 syntax error on chrome browser](https://stackoverflow.com/questions/57423244/manifest-line-1-column-1-syntax-error-on-chrome-browser) that this had to do with the manifest.json file that I also deleted because I thought it could be deleted in my code. With the help of StackOverflow I then retrieved the manifest.json file and I did not get this error anymore. Now I could finally start coding and fetching the data.    
+
+## Creating components
+To test if I understood how React worked, I decided to write a component for the page title and a component for a simple button. First I wrote the title component in another file that I had stored in my 'atoms' folder within the src folder:
+```javascript
+import React from 'react';
+
+export const Title =  ({ title }) => {
+  return <h1>{ title }</h1>
+};
+``` 
+After this I wrote the button component, again as a separate file within my 'atoms' folder in the 'src' folder:
+
+```javascript
+import React from 'react';
+import './CreateButton.css';
+
+export const CreateButton = ({ text }) => {
+  return (
+    <>
+      <button className="button">{ text }</button>
+    </>
+  )
+};
+```
+Finally I changed my App component and loaded the other components:
+```javascript
+import './App.css';
+import { CreateButton } from './Components/Atoms/CreateButton';
+import { Title } from './Components/Atoms/Title';
+
+function App() {
+  return (
+    <div className="App">
+      <Title title="Charging points per parking area"/>
+      <CreateButton text="Click me!"/>
+    </div>
+  );
+}
+```
+
+When this worked, I could start fetching the data. This can read on this page: [Wiki - Collecting the data in React](https://github.com/veerleprins/frontend-applications/wiki/Collect-the-Data-in-React).
