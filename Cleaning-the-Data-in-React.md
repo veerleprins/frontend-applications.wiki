@@ -1,4 +1,10 @@
-After fetching the data (that can be read on this page: [Wiki - Collecting the data in Reac](https://github.com/veerleprins/frontend-applications/wiki/Collect-the-Data-in-React)), this data of course still had to be cleaned up. Fortunately, I had already written reusable code during the [functional data course](https://github.com/veerleprins/frontend-data/wiki/Cleaning-the-Datasets) to clean up the data. But, I also had to write new code, since I would now use several instead of 2 APIs.
+After fetching the data (that can be read on this page: [Wiki - Collecting the data in Reac](https://github.com/veerleprins/frontend-applications/wiki/Collect-the-Data-in-React)), this data of course still had to be cleaned up. Fortunately, I had already written reusable code during the [functional data course](https://github.com/veerleprins/frontend-data/wiki/Cleaning-the-Datasets) to clean up the data. But, I also had to write new code, since I would now use several instead of 2 APIs.    
+
+Jump to:
+* [Reuse my old code](https://github.com/veerleprins/frontend-applications/wiki/Cleaning-the-Data-in-React#reuse-my-old-code)
+* [Writing new code](https://github.com/veerleprins/frontend-applications/wiki/Cleaning-the-Data-in-React#writing-new-code)
+  * [Getting the 10 most popular electric cars](https://github.com/veerleprins/frontend-applications/wiki/Cleaning-the-Data-in-React#getting-the-10-most-popular-electric-cars)
+  * [Getting the amount of cars](https://github.com/veerleprins/frontend-applications/wiki/Cleaning-the-Data-in-React#getting-the-amount-of-cars)
 
 ## Reuse my old code
 So first I started by copying my previously written code to my **fetchData.js** file. These were the functions below:

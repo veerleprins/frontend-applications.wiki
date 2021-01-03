@@ -23,13 +23,30 @@ Jump to:
 9. React. (n.d.-a). React – A JavaScript library for building user interfaces. Retrieved 30 November 2020, from https://reactjs.org/
 10. React. (n.d.-b). Team –. Retrieved 30 November 2020, from https://reactjs.org/community/team.html
 11. Vue.js. (n.d.-b). Introduction - What is Vue.js. Retrieved 30 November 2020, from https://vuejs.org/v2/guide/
-12. 
+<!-- Hier begint pagina 'How to Code in React' -->
+12. Eygi, C. (2020, November 5). React Functional Components, Props, and JSX – React.js Tutorial for Beginners. FreeCodeCamp.Org. https://www.freecodecamp.org/news/react-components-jsx-props-for-beginners/
+13. Li, A. & StackOverflow. (2016, September 13). What does JSX stand for? Stack Overflow. https://stackoverflow.com/questions/39461805/what-does-jsx-stand-for
+14. React. (n.d.-a). Introducing JSX –. Retrieved 21 December 2020, from https://reactjs.org/docs/introducing-jsx.html
+15. React. (n.d.-a). Components and Props –. Retrieved 22 December 2020, from https://reactjs.org/docs/components-and-props.html
+16. Ravichandran, A. (2019, February 17). React Lifecycle Methods - A Deep Dive. Programming with Mosh. https://programmingwithmosh.com/javascript/react-lifecycle-methods/#:%7E:text=What%20are%20React%20lifecycle%20methods,birth%2C%20growth%2C%20and%20death.
+17. Khatri, S. & StackOverflow. (2017, June 12). ReactJS lifecycle method inside a function Component. Stack Overflow. https://stackoverflow.com/questions/44506207/reactjs-lifecycle-method-inside-a-function-component
+18. Mandal, M. & Medium. (2020, December 22). React Lifecycle methods with examples - How To React. Medium. https://medium.com/how-to-react/react-life-cycle-methods-with-examples-2bdb7465332b
+19. React. (n.d.-d). State and Lifecycle –. Retrieved 27 December 2020, from https://reactjs.org/docs/state-and-lifecycle.html
+20. CodinGame. (n.d.). React Lifecycle Methods Render And ComponentDidMount. Retrieved 27 December 2020, from https://www.codingame.com/playgrounds/8747/react-lifecycle-methods-render-and-componentdidmount
+21. Woodson, M. (2019, October 30). Fetching Data and Updating State in a React Class. Pluralsight. https://www.pluralsight.com/guides/fetching-data-updating-state-react-class
+22. React. (n.d.-a). .Component –. Retrieved 23 December 2020, from https://reactjs.org/docs/react-component.html#constructor
+23. NiceSnippets. (2020, January 22). What is componentWillUnmount in Reactjs With Example. NiceSnippets.Com. https://www.nicesnippets.com/blog/what-is-componentwillunmount-in-reactjs-with-example
+24. GeeksforGeeks. (n.d.). ReactJS componentWillUnmount() Method. Retrieved 23 December 2020, from https://www.geeksforgeeks.org/reactjs-componentwillunmount-method/
+25. React. (n.d.-c). Introducing Hooks –. Retrieved 27 December 2020, from https://reactjs.org/docs/hooks-intro.html
+26. React. (n.d.-h). Using the State Hook –. Retrieved 27 December 2020, from https://reactjs.org/docs/hooks-state.html
+27. React. (n.d.-h). Using the Effect Hook –. Retrieved 27 December 2020, from https://reactjs.org/docs/hooks-effect.html
+<!-- Vanaf hier getting started -->
 
 #### Code:
-1. 
-2. 
-3.
-4. 
+1. Code Drip by Aaron Jack. (2019, December 18). Learn REACT JS in just 5 MINUTES (2020) [Video]. YouTube. https://www.youtube.com/watch?v=MRIMT0xPXFI&ab_channel=CodeDripbyAaronJack
+2. Frost, B. (2020, August 31). Atomic Design. Brad Frost. https://bradfrost.com/blog/post/atomic-web-design/
+3. Shakil. (2019, August 9). Manifest: Line: 1, column: 1, Syntax error on Chrome browser [Comment on the article “Manifest: Line: 1, column: 1, Syntax error on Chrome browser”]. Stack Overflow. https://stackoverflow.com/questions/57423244/manifest-line-1-column-1-syntax-error-on-chrome-browser
+4. Gowtham, S. (2019, December 20). How to Fetch Data using React hooks. Reactgo. https://reactgo.com/fetch-data-react-hooks/
 
 <!-- 
 https://www.youtube.com/watch?v=9U3IhLAnSxM&ab_channel=ColtSteele 
