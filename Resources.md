@@ -1,11 +1,35 @@
-Below are all of the resources I used for the datasets, code and information in the wiki:
+Below are all of the resources I used for the datasets, code and information in the wiki:    
+
+Jump to:
+* [Datasets](https://github.com/veerleprins/frontend-applications/wiki/Resources#datasets)
+* [Information for the wiki](https://github.com/veerleprins/frontend-applications/wiki/Resources#information-for-the-wiki)
+* [Code](https://github.com/veerleprins/frontend-applications/wiki/Resources#code)
 
 #### Datasets:
+1. RDW. (2020, 31 december). Alleen Personenauto’s | Open Data | RDW [Dataset]. Rijksdienst voor het Wegverkeer (RDW). https://opendata.rdw.nl/Voertuigen/Alleen-Personenauto-s/dy9u-ian4
+2. RDW. (2020b, december 31). Elektrische voertuigen | Open Data | RDW [Dataset]. Rijksdienst voor het Wegverkeer (RDW). https://opendata.rdw.nl/Voertuigen/Elektrische-voertuigen/w4rt-e856
+3. RDW. (2021, 3 januari). GEO Parkeer Garages | Open Data | RDW [Dataset]. Rijksdienst voor het Wegverkeer (RDW). https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34
+4. RDW. (2021b, januari 3). Open Data Parkeren: SPECIFICATIES PARKEERGEBIED | Open Data | RDW [Dataset]. Rijksdienst voor het Wegverkeer (RDW). https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s
 
 #### Information for the wiki:
+1. IsGeschiedenis. (z.d.). Geschiedenis van de Volkskrant. Geraadpleegd op 30 oktober 2020, van https://isgeschiedenis.nl/nieuws/geschiedenis-van-de-volkskrant
+2. de Volkskrant. (z.d.). Over de Volkskrant | De Volkskrant Service. Geraadpleegd op 30 oktober 2020, van https://www.volkskrant.nl/service/over-ons
+3. . M. (2020, 24 juni). Top 10 Populairste Kranten van Nederland (2020). Alletop10lijstjes. https://www.alletop10lijstjes.nl/top-10-populairste-kranten-van-nederland-2020/
+4. Morris, S. (2019, 19 mei). Tech 101: What Is a JavaScript Framework? Here’s Everything You Need to Know. Skillcrush. https://skillcrush.com/blog/what-is-a-javascript-framework/
+5. Agarwal, D. (2020, 26 april). 10 Most Popular Javascript Frameworks in 2020. Coursesity. https://blog.coursesity.com/popular-javascript-frameworks/
+6. Icicle. (2020, 8 oktober). Angular vs React vs Vue vs Svelte: A Comparison of the Top Frontend Frameworks. Icicle - Web & Mobile App Development on Ruby on Rails, React Native, Elixir. https://www.icicletech.com/blog/angular-react-vue-svelte-comparison
+7. Vue.js. (z.d.). Comparison with Other Frameworks â Vue.js. Geraadpleegd op 27 november 2020, van https://vuejs.org/v2/guide/comparison.html#HTML-amp-CSS
+8. Boisdequin, H. (2020, 29 november). React vs Vue vs Angular vs Svelte. DEV Community. https://dev.to/hb/react-vs-vue-vs-angular-vs-svelte-1fdm
+9. React. (z.d.). React – A JavaScript library for building user interfaces. Geraadpleegd op 30 november 2020, van https://reactjs.org/
+10. React. (z.d.-b). Team –. Geraadpleegd op 30 november 2020, van https://reactjs.org/community/team.html
+11. Vue.js. (z.d.-b). Introduction - What is Vue.js. Geraadpleegd op 30 november 2020, van https://vuejs.org/v2/guide/
+12. 
 
 #### Code:
-
+1. 
+2. 
+3.
+4. 
 
 <!-- 
 https://www.youtube.com/watch?v=9U3IhLAnSxM&ab_channel=ColtSteele 
@@ -135,3 +159,11 @@ https://medium.com/better-programming/react-hooks-vs-classes-add2676a32f2
 https://medium.com/javascript-in-plain-english/implementing-useref-in-react-732908aa1998
 // UseRef in React
  -->
+
+ <!-- 
+ https://www.youtube.com/watch?v=9U3IhLAnSxM&ab_channel=ColtSteele
+ https://www.youtube.com/watch?v=MRIMT0xPXFI&ab_channel=CodeDripbyAaronJack
+ https://github.com/veerleprins/frontend-applications/commit/b6ba55dba918de6eb76f130808e7537ccf781c34
+ https://www.freecodecamp.org/news/npm-vs-npx-whats-the-difference/
+ https://www.freecodecamp.org/news/install-react-with-create-react-app/
+  -->
