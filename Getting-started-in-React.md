@@ -34,7 +34,7 @@ My folder structure is shown below as a screenshot:
 
 <img width="182" alt="Screenshot 2020-12-31 at 12 43 26" src="https://user-images.githubusercontent.com/35265583/103409405-f2f7b700-4b66-11eb-805d-cdc3e8c20d9d.png">
 
-In retrospect, I already made a mistake here by writing everything in capital letters. This meant that deploying later in my process did not work. This can read on the page: [Wiki - Deploying my Application]().
+In retrospect, I already made a mistake here by writing everything in capital letters. This meant that deploying later in my process did not work. This can read on the page: [Wiki - Deploying the Application](https://github.com/veerleprins/frontend-applications/wiki/Deploying-the-Application).
 
 ## Delete unnecessary files
 After structuring my folders I started deleting all unnecessary files and code. This was mainly the code in the HTML and CSS files. This code was about a title, the rotating React SVG, a paragraph and its styling. Then I got the below error in my code:
