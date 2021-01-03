@@ -103,7 +103,11 @@ Finally, I only had to take the first 10 values. I did this by slicing the array
 ```javascript
   const first10Cars = uniqueBrands.slice(0, 10);
 ```
-And so my dataset was ready to create the bar chart. Fortunately, I actually had no errors during the cleaning of this data. So in other words: Everything went exactly as I wanted.
+And so my dataset was ready to create the bar chart. Fortunately, I actually had no errors during the cleaning of this data. So in other words: Everything went exactly as I wanted. Below I have shown screenshots of the before and after of the API that I transformed into the dataset I needed for the bar chart.    
+**Before:**    
+![Screenshot of a object in the electric cars API.](https://user-images.githubusercontent.com/35265583/103477281-b376d800-4dbd-11eb-82cf-def688a329b1.png)    
+**After:**    
+![Screenshot of a object in the transformed dataset.](https://user-images.githubusercontent.com/35265583/103477293-ce494c80-4dbd-11eb-8547-0acb8eff270d.png)
 
 ### Getting the amount of cars
 Finally, I wanted to make a pie chart with the number of non-electric cars compared to the number of other cars. For this I created an array containing two objects: one for the electric cars and one for the other cars. Per object I gave it a key, label, number and percentage. First I calculated the percentage:
@@ -152,6 +156,13 @@ function createArr(cars, elecs, percCars, percElec) {
   }]
 }
 ```
+Below I have posted screenshots of the before and after of the APIs (All cars and the electric cars) that I transformed into the object I needed for the pie chart.    
+**Before:**    
+![Screenshot of a object in the electric cars API.](https://user-images.githubusercontent.com/35265583/103477281-b376d800-4dbd-11eb-82cf-def688a329b1.png)    
+![Screenshot of the all cars API with a count.](https://user-images.githubusercontent.com/35265583/103477435-35b3cc00-4dbf-11eb-8f77-fe845f7566b2.png)    
+
+**After:**    
+![Screenshot the object created for the pie chart.](https://user-images.githubusercontent.com/35265583/103477452-53813100-4dbf-11eb-839f-9d2d3c9898a3.png)    
 
 ## Using useEffect wrong
 ...
