@@ -20,4 +20,6 @@
 
 [:shower: Cleaning the Data in React](https://github.com/veerleprins/frontend-applications/wiki/Cleaning-the-Data-in-React)   
 
-[:bar_chart: Using D3 in React](https://github.com/veerleprins/frontend-applications/wiki/Using-D3-in-React)
+[:bar_chart: Using D3 in React](https://github.com/veerleprins/frontend-applications/wiki/Using-D3-in-React)    
+
+[:globe_with_meridians: Deploying in React](https://github.com/veerleprins/frontend-applications/wiki/Deploying-in-React)
