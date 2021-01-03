@@ -1,6 +1,6 @@
 The concept / theme for this data visualization is **parking an electric car in the Netherlands**.
 
-<img width="400" height="300" alt="Charging electric car sign on green background" src="https://user-images.githubusercontent.com/35265583/99088537-79aeff80-25cc-11eb-99ae-0b07fe339bd7.jpg">
+<img width="500" height="350" alt="Charging electric car sign on green background" src="https://user-images.githubusercontent.com/35265583/103477561-5e889100-4dc0-11eb-908d-d519ae645a23.jpg">    
 
 
 ## Mindmap
@@ -26,7 +26,7 @@ After this, a lecture was given by Suus ten Voorde, a former CMD-student about i
 
 Unfortunately, while creating my visualizations, I found out that it would be an awful lot of work to visualize this. For this reason I decided to switch the research question back to the research question for Suus's college. So my ultimate main question became:    
 
-> ### **What about parking an electric car in the Netherlands?**   
+> ### **What about parking an electric car in the Netherlands?**    
 
 
 ### Hypothesis / My assumption
@@ -45,7 +45,7 @@ My assumption is that there are more parking facilities for electric cars in the
 To answer these questions with the visualisations, I used the following datasets from the RDW:
 * [SPECIFICATIES PARKEERGEBIED](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s)
 * [GEO Parkeer Garages](https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34)
-* [Gekentekende Voertuigen](https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2)
+* [Alleen Personenauto's](https://opendata.rdw.nl/Voertuigen/Alleen-Personenauto-s/dy9u-ian4)
 * [Elektrische Voertuigen](https://opendata.rdw.nl/Voertuigen/Elektrische-voertuigen/w4rt-e856)
 
 The variables I need:
@@ -57,7 +57,14 @@ The variables I need:
 
 
 ## Sketches of the visualization:
-Before creating the visualization using the code, it is important to consider how I want to create my visualization. For this reason, various sketches have been made. I have shown these below:
+Before creating the visualization using the code, it is important to consider how I want to create my visualization. For this reason, various sketches have been made. I have shown these below:    
+
+**First idea:**    
+<img width="500" height="300" alt="Charging electric car sign on green background" src="https://user-images.githubusercontent.com/35265583/103477699-9217eb00-4dc1-11eb-9b50-af0ebf22ee7d.jpg">   
+
+**Final idea:**    
+
+<img width="400" height="600" alt="Charging electric car sign on green background" src="https://user-images.githubusercontent.com/35265583/103477683-744a8600-4dc1-11eb-8ef9-d3c9c0dc1168.jpg">  
 
 <!-- Aan de hand van Suus ten Voorde haar inspiratie talk, ben ik weer bij de eerste fase gekomen voor het ontwikkelen van mijn concept. Namelijk het kijken naar voor wie ik ontwerp en waarom. Wel kijk ik nog steeds naar het thema elektrische auto's aangezien ik daar in eerste instatie al geïnteresseerd in was en nog steeds ben.
 

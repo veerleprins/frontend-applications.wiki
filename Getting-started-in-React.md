@@ -18,32 +18,33 @@ Since I don't know much about the differences between the different bundlers and
 
 Since I followed the Tech block in the 2nd grade of CMD, I already had npm installed on my laptop. For this reason I just had to install React in a new project. I did this by throwing the code below into the terminal in the appropriate directory:
 ```
-$ npm create-react-app
+$ npx create-react-app "name folder"
 ```
 Then I typed ```npm start``` into the terminal and a new link automatically opened in my browser at localhost//:3000 containing an intro to React. Fortunately, this immediately went according to plan and I did not run into any problems.  
 
 ## Structuring folders
 Before I started coding, I wanted to have a structure within my repository so that my code would be easy to find and understand later on. Coincidentally I once saw the [Atomic Web Design structure by Brad Frost](https://bradfrost.com/blog/post/atomic-web-design/) and I thought it would be useful to get started. Later in a lecture that [Laurens](https://github.com/Razpudding) gave, he also mentioned this, which also convinced me to work with it.   
 
-The **Atomic Web Design** literally means that you create a structure based on biology: from *atoms* to *molecules* to *organisms* etc. In my **src** folder I created a components folder containing the different folders:
-* atoms
-* molecules
-* organisms    
+The **Atomic Web Design** literally means that you create a structure based on biology: from *atoms* to *molecules* to *organisms* etc. In my **src** folder I created a *Components* folder containing the different folders:
+* Atoms
+* Molecules
+* Organisms    
 
 My folder structure is shown below as a screenshot:    
 
-<img width="214" alt="Screenshot of my folder structure in my code editor" src="https://user-images.githubusercontent.com/35265583/101364282-acce7100-38a2-11eb-8705-d328a1554708.png">
+<img width="182" alt="Screenshot 2020-12-31 at 12 43 26" src="https://user-images.githubusercontent.com/35265583/103409405-f2f7b700-4b66-11eb-805d-cdc3e8c20d9d.png">
 
-Later on I also started using modules and images and I also made separate folders for this. For example, my total folder structure can be seen below:   
-
-<img width="214" alt="Screenshot of my folder structure at the end of the project within my code editor" src="https://user-images.githubusercontent.com/35265583/101364844-531a7680-38a3-11eb-9dd5-ce6a9bca9e5c.png">
+In retrospect, I already made a mistake here by writing everything in capital letters. This meant that deploying later in my process did not work. This can read on the page: [Wiki - Deploying my Application]().
 
 ## Delete unnecessary files
 After structuring my folders I started deleting all unnecessary files and code. This was mainly the code in the HTML and CSS files. This code was about a title, the rotating React SVG, a paragraph and its styling. Then I got the below error in my code:
 ```
 Manifest: Line: 1, column: 1, Syntax error on Chrome browser
 ```
-At first I had no idea what this meant or how to fix it. By searching online, I found out through [StackOverflow - Manifest line 1 column 1 syntax error on chrome browser](https://stackoverflow.com/questions/57423244/manifest-line-1-column-1-syntax-error-on-chrome-browser) that this had to do with the manifest.json file that I also deleted because I thought it could be deleted in my code. With the help of StackOverflow I then retrieved the manifest.json file and I did not get this error anymore. Now I could finally start coding and fetching the data.    
+At first I had no idea what this meant or how to fix it. By searching online, I found out through [StackOverflow - Manifest line 1 column 1 syntax error on chrome browser](https://stackoverflow.com/questions/57423244/manifest-line-1-column-1-syntax-error-on-chrome-browser) that this had to do with the manifest.json file that I also deleted because I thought it could be deleted in my code. With the help of StackOverflow I then retrieved the manifest.json file and I did not get this error anymore. Below my files after I deleted all unnecessary files:
+
+<img width="176" alt="Screenshot 2020-12-31 at 12 55 28" src="https://user-images.githubusercontent.com/35265583/103409512-803b0b80-4b67-11eb-8fde-661170db2d81.png">
+
 
 ## Creating test components
 To test if I understood how React worked, I decided to write a component for the page title and a component for a simple button. First I wrote the title component in another file that I had stored in my 'atoms' folder within the src folder:
