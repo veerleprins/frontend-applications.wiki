@@ -56,7 +56,11 @@ Jump to:
 6.
 
 ## Illustrations:
-1. freebie supply. (z.d.). Volkskrant Logo [Illustratie]. Volkskrant Logo PNG Transparent & SVG Vector - Freebie Supply. https://freebiesupply.com/logos/volkskrant-logo/
+1. freebie supply. (n.d.). Volkskrant Logo [Illustratie]. Volkskrant Logo PNG Transparent & SVG Vector - Freebie Supply. https://freebiesupply.com/logos/volkskrant-logo/
+2. freebie supply. (n.d.-a). React Logo [Illustratie]. React Logo PNG Transparent & SVG Vector - Freebie Supply. https://freebiesupply.com/logos/react-logo/
+3. freebie supply. (n.d.-c). VUE Logo [Illustratie]. VUE Logo PNG Transparent & SVG Vector - Freebie Supply. https://freebiesupply.com/logos/vue-logo/
+4. Roberto Huertas, R. & icon icons. (n.d.). File, type, svelte Free Icon [Illustratie]. File, Type, Svelte Free Icon of Vscode. https://icon-icons.com/icon/file-type-svelte/130137
+
 <!--
 https://www.youtube.com/watch?v=9U3IhLAnSxM&ab_channel=ColtSteele
 // Voor het leren van React ( video hooks react beginners guide )
