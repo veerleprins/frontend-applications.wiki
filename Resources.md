@@ -1,17 +1,21 @@
-Below are all of the resources I used for the datasets, code and information in the wiki:    
+Below are all of the resources I used for the datasets, code and information in the wiki:
 
 Jump to:
-* [Datasets](https://github.com/veerleprins/frontend-applications/wiki/Resources#datasets)
-* [Information for the wiki](https://github.com/veerleprins/frontend-applications/wiki/Resources#information-for-the-wiki)
-* [Code](https://github.com/veerleprins/frontend-applications/wiki/Resources#code)
+
+- [Datasets](https://github.com/veerleprins/frontend-applications/wiki/Resources#datasets)
+- [Information for the wiki](https://github.com/veerleprins/frontend-applications/wiki/Resources#information-for-the-wiki)
+- [Code](https://github.com/veerleprins/frontend-applications/wiki/Resources#code)
+- [Illustrations](https://github.com/veerleprins/frontend-applications/wiki/Resources#illustrations)
 
 #### Datasets:
+
 1. RDW. (2020, December 31). Alleen Personenauto’s | Open Data | RDW [Dataset]. Rijksdienst voor het Wegverkeer (RDW). https://opendata.rdw.nl/Voertuigen/Alleen-Personenauto-s/dy9u-ian4
 2. RDW. (2020, December 31). Elektrische voertuigen | Open Data | RDW [Dataset]. Rijksdienst voor het Wegverkeer (RDW). https://opendata.rdw.nl/Voertuigen/Elektrische-voertuigen/w4rt-e856
 3. RDW. (2021, January 3). GEO Parkeer Garages | Open Data | RDW [Dataset]. Rijksdienst voor het Wegverkeer (RDW). https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34
 4. RDW. (2021b, January 3). Open Data Parkeren: SPECIFICATIES PARKEERGEBIED | Open Data | RDW [Dataset]. Rijksdienst voor het Wegverkeer (RDW). https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s
 
 #### Information for the wiki:
+
 1. IsGeschiedenis. (n.d.). Geschiedenis van de Volkskrant. Retrieved 30 October 2020, from https://isgeschiedenis.nl/nieuws/geschiedenis-van-de-volkskrant
 2. de Volkskrant. (n.d.). Over de Volkskrant | De Volkskrant Service. Retrieved 30 October 2020, from https://www.volkskrant.nl/service/over-ons
 3. . M. (2020, June 24). Top 10 Populairste Kranten van Nederland (2020). Alletop10lijstjes. https://www.alletop10lijstjes.nl/top-10-populairste-kranten-van-nederland-2020/
@@ -43,13 +47,18 @@ Jump to:
 <!-- Vanaf hier getting started -->
 
 #### Code:
+
 1. Code Drip by Aaron Jack. (2019, December 18). Learn REACT JS in just 5 MINUTES (2020) [Video]. YouTube. https://www.youtube.com/watch?v=MRIMT0xPXFI&ab_channel=CodeDripbyAaronJack
 2. Frost, B. (2020, August 31). Atomic Design. Brad Frost. https://bradfrost.com/blog/post/atomic-web-design/
 3. Shakil. (2019, August 9). Manifest: Line: 1, column: 1, Syntax error on Chrome browser [Comment on the article “Manifest: Line: 1, column: 1, Syntax error on Chrome browser”]. Stack Overflow. https://stackoverflow.com/questions/57423244/manifest-line-1-column-1-syntax-error-on-chrome-browser
 4. Gowtham, S. (2019, December 20). How to Fetch Data using React hooks. Reactgo. https://reactgo.com/fetch-data-react-hooks/
+5. Stenius, M. (2019, June 19). How to get started with D3 and React. FreeCodeCamp.Org. https://www.freecodecamp.org/news/how-to-get-started-with-d3-and-react-c7da74a5bd9f/
+6.
 
-<!-- 
-https://www.youtube.com/watch?v=9U3IhLAnSxM&ab_channel=ColtSteele 
+## Illustrations:
+1. freebie supply. (z.d.). Volkskrant Logo [Illustratie]. Volkskrant Logo PNG Transparent & SVG Vector - Freebie Supply. https://freebiesupply.com/logos/volkskrant-logo/
+<!--
+https://www.youtube.com/watch?v=9U3IhLAnSxM&ab_channel=ColtSteele
 // Voor het leren van React ( video hooks react beginners guide )
 
 https://reactgo.com/fetch-data-react-hooks/
@@ -68,10 +77,10 @@ https://www.bitnative.com/2020/07/06/four-ways-to-fetch-data-in-react/
 // 4 manieren om data te fetchen in React
 
 https://dev.to/alexandrudanpop/correctly-handling-async-await-in-react-components-4h74
-// Fetching data in React d.m.v. Async await 
+// Fetching data in React d.m.v. Async await
 
 https://medium.com/@shivamkumar19/react-fetch-data-e19c37736950
-// Fetching data in React 
+// Fetching data in React
 
 https://www.robinwieruch.de/react-pass-props-to-component
 // Hoe gebruik je props in React & Wat zijn props
@@ -110,7 +119,7 @@ https://dmitripavlutin.com/react-useeffect-explanation/
 // Extra uitleg over useEffect() hook in React
 
 https://www.youtube.com/watch?v=SOnMln3W0U8
-// Filmpje handig nog voor Local Storage 
+// Filmpje handig nog voor Local Storage
 
 https://gist.github.com/rxaviers/7360908
 // Emojis voor markdown files
@@ -162,7 +171,7 @@ https://programmingwithmosh.com/javascript/react-lifecycle-methods/#:~:text=What
 // Informatie voor lifecycle methods in wiki
 
 https://medium.com/wesionary-team/react-functional-components-vs-class-components-86a2d2821a22
-// Verschil react hooks vs. class 
+// Verschil react hooks vs. class
 
 https://www.freecodecamp.org/news/react-components-jsx-props-for-beginners/
 // Hoe ik begon met react
@@ -184,3 +193,52 @@ https://medium.com/javascript-in-plain-english/implementing-useref-in-react-7329
  https://www.freecodecamp.org/news/npm-vs-npx-whats-the-difference/
  https://www.freecodecamp.org/news/install-react-with-create-react-app/
   -->
+
+  <!-- https://medium.com/@Roli_Dori/svelte-js-two-way-binding-ded98a89af1c -->
+
+  <!-- 
+  https://blog.teamtreehouse.com/use-html5-sectioning-elements
+  http://bl.ocks.org/dbuezas/9306799
+  https://www.tutorialsteacher.com/d3js/create-pie-chart-using-d3js
+  https://www.tutorialsteacher.com/codeeditor?cid=d3-50
+
+  https://www.d3-graph-gallery.com/graph/pie_annotation.html
+
+  https://vizhub.com/veerleprins/4691ac36cd154fcd832c77679055a7dc?edit=files&file=index.js&line
+
+  https://www.youtube.com/watch?v=lnXf1mpFGb8&ab_channel=FrontendTips
+
+  https://www.geeksforgeeks.org/d3-js-arc-centroid-function/
+
+  https://www.smashingmagazine.com/2020/04/react-hooks-best-practices/
+
+  https://medium.com/weekly-webtips/making-components-the-basic-ingredients-of-class-and-functional-components-in-react-21dd5c61efb6
+
+  https://medium.com/how-to-react/react-life-cycle-methods-with-examples-2bdb7465332b
+
+  https://medium.com/habilelabs/what-are-component-lifecycle-methods-in-react-js-5269aaa37046
+
+  https://medium.com/better-programming/react-component-lifecycle-methods-with-react-hooks-efcd04987805
+
+  https://medium.com/swlh/react-hook-a-guide-to-learning-useeffect-11687e777aeb
+
+  https://tkssharma.gitbook.io/react-training/day-02/constructor-or-lifecycle
+
+  https://www.tutorialandexample.com/react-constructors/
+
+  https://medium.com/how-to-react/react-life-cycle-methods-with-examples-2bdb7465332b
+
+  https://medium.com/better-programming/react-component-lifecycle-methods-with-react-hooks-efcd04987805
+
+  https://www.jquery-az.com/react-component-lifecycle/#componentDidMount
+
+  https://linguinecode.com/post/react-componentdidupdate-vs-useeffect
+
+  https://thoughtsandstuff.com/componentwillunmount-functional-components-react/
+
+  https://dev.to/cesareferrari/how-to-use-componentdidupdate-in-react-30en
+
+  https://www.mindk.com/blog/react-vs-vue/
+
+  https://www.clickittech.com/developer/benefits-of-react/
+   -->
