@@ -22,7 +22,10 @@ Despite the fact that this concept is fairly clear, in practice it appears to be
 In JavaScript there are many different frameworks (or libraries that function as frameworks) to build your project with. This is partly because you could also write a framework yourself. Yet there are some that are the best known and also the most used. The most famous are **React**, **Angular** and **Vue** [Source](https://blog.coursesity.com/popular-javascript-frameworks/). As an assignment for *De Volkskrant*, a choice could mainly be made from the frameworks React, Vue or Svelte. I will briefly tell you something about this per framework and list the pros and cons based on some resources: [Source](https://www.icicletech.com/blog/angular-react-vue-svelte-comparison), [Source](https://vuejs.org/v2/guide/comparison.html#HTML-amp-CSS), [Source](https://dev.to/hb/react-vs-vue-vs-angular-vs-svelte-1fdm):
 
 ### React
-React was developed by a small group that works fulltime at Facebook. Today there are also many contributors around the world. They describe React as **a library for building user interfaces** ([Source](https://reactjs.org/), [Source](https://reactjs.org/community/team.html)). So actually React is a library and not a framework.   
+<img width="35" height="30" alt="Logo React.js" src="https://user-images.githubusercontent.com/35265583/103945486-8e73c380-5135-11eb-8b11-141e82d8ad53.png">    
+
+React was developed by a small group that works fulltime at Facebook. Today there are also many contributors around the world. They describe React as **a library for building user interfaces** ([Source](https://reactjs.org/), [Source](https://reactjs.org/community/team.html), [Source logo](https://freebiesupply.com/logos/react-logo/)). So actually React is a library and not a framework.   
+
 
 #### Pros
 * Easy to learn and use.
@@ -33,7 +36,9 @@ React was developed by a small group that works fulltime at Facebook. Today ther
 * Uses JSX, so no real structure in HTML and JavaScript.    
 
 ### Vue
-Vue was created by the ex-Google employee Evan You in 2014. On the website, Vue is described as: **a progressive framework for building user interfaces** ([Source](https://www.icicletech.com/blog/angular-react-vue-svelte-comparison), [Source](https://vuejs.org/v2/guide/)). So Vue is a framework.
+<img width="35" height="30" alt="Logo Vue.js" src="https://user-images.githubusercontent.com/35265583/103946599-173f2f00-5137-11eb-8a74-daf036e5d3c9.png">   
+
+Vue was created by the ex-Google employee Evan You in 2014. On the website, Vue is described as: **a progressive framework for building user interfaces** ([Source](https://www.icicletech.com/blog/angular-react-vue-svelte-comparison), [Source](https://vuejs.org/v2/guide/), [Source logo](https://freebiesupply.com/logos/vue-logo/)). So Vue is a framework.    
 
 #### Pros
 * Great documentation.
@@ -44,7 +49,9 @@ Vue was created by the ex-Google employee Evan You in 2014. On the website, Vue 
 * Fewer resources (compared to React).
 
 ### Svelte
-Svelte was created by Rich Harris, graphics editor at the New York Times, in 2016. Svelte is described as a **compiler** rather than a framework ([Source](https://www.icicletech.com/blog/angular-react-vue-svelte-comparison), [Source](https://dev.to/hb/react-vs-vue-vs-angular-vs-svelte-1fdm)).
+<img width="35" height="30" alt="Logo Svelte" src="https://user-images.githubusercontent.com/35265583/103947278-22df2580-5138-11eb-9e7b-a80e2d0880be.png">    
+
+Svelte was created by Rich Harris, graphics editor at the New York Times, in 2016. Svelte is described as a **compiler** rather than a framework ([Source](https://www.icicletech.com/blog/angular-react-vue-svelte-comparison), [Source](https://dev.to/hb/react-vs-vue-vs-angular-vs-svelte-1fdm), [Source logo](https://icon-icons.com/icon/file-type-svelte/130137)).
 
 #### Pros
 * Svelte contains a great documentation based on examples (therefore very practical).
@@ -56,6 +63,6 @@ Svelte was created by Rich Harris, graphics editor at the New York Times, in 201
 * Confusion in the syntax and variable names.
 
 ## Chosen framework
-Personally, I think it is important that a framework has a good community for fixing errors. In addition, I am someone who can structure code well and I found it less important that for example, JSX could be less structured. I also think it is important that a framework is still somewhat flexible, especially in this case when we have to work with the library D3 within a framework to be able to create graphs.    
+Personally, I think it is important that a framework has a good community for fixing errors. This is mainly because I have never worked with a framework before. In addition, I am someone who can structure code well and I found it less important that for example, JSX could be less structured. I also think it is important that a framework is still somewhat flexible, especially in this case when we have to work with the library D3 within a framework to be able to create graphs.    
 
-So, based on the pros and cons of the different frameworks that I have mentioned and on my own personal preferences, I decided to start working with **React**. 
+So, based on the pros and cons of the different frameworks that I have mentioned and on my own personal preferences, I decided to start working with **React**.
