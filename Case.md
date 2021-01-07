@@ -1,10 +1,9 @@
-## Client
-The client for this assignment is the Dutch daily newspaper _'De Volkskrant'_ which has been around for a little over 100 years. _De Volkskrant_ is originally a Roman Catholic newspaper but due to the de-silencing in the 1960s it has been transformed into a newspaper for everyone [(Source1)](https://isgeschiedenis.nl/nieuws/geschiedenis-van-de-volkskrant). The newspaper reaches people through a physical and digital version and is in the top 3 most read newspapers in the Netherlands ([Source2](https://www.volkskrant.nl/service/over-ons), [Source3](https://www.alletop10lijstjes.nl/top-10-populairste-kranten-van-nederland-2020/)).    
-
 <br>
 <img width="350" height="45" alt="Charging electric car sign on green background" src="https://user-images.githubusercontent.com/35265583/103943902-2de38700-5133-11eb-885b-da10a14b504e.png">     
 
-<br>
+
+## Client
+The client for this assignment is the Dutch daily newspaper _'De Volkskrant'_ which has been around for a little over 100 years. _De Volkskrant_ is originally a Roman Catholic newspaper but due to the de-silencing in the 1960s it has been transformed into a newspaper for everyone [(Source1)](https://isgeschiedenis.nl/nieuws/geschiedenis-van-de-volkskrant). The newspaper reaches people through a physical and digital version and is in the top 3 most read newspapers in the Netherlands ([Source2](https://www.volkskrant.nl/service/over-ons), [Source3](https://www.alletop10lijstjes.nl/top-10-populairste-kranten-van-nederland-2020/)).    
 
 
 ## The assignment
