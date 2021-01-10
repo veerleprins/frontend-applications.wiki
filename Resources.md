@@ -53,29 +53,28 @@ Jump to:
 3. Shakil. (2019, August 9). Manifest: Line: 1, column: 1, Syntax error on Chrome browser [Comment on the article “Manifest: Line: 1, column: 1, Syntax error on Chrome browser”]. Stack Overflow. https://stackoverflow.com/questions/57423244/manifest-line-1-column-1-syntax-error-on-chrome-browser
 4. Gowtham, S. (2019, December 20). How to Fetch Data using React hooks. Reactgo. https://reactgo.com/fetch-data-react-hooks/
 5. Stenius, M. (2019, June 19). How to get started with D3 and React. FreeCodeCamp.Org. https://www.freecodecamp.org/news/how-to-get-started-with-d3-and-react-c7da74a5bd9f/
-6.
+6. Cho, K. (2019, 31 januari). How to create a pie chart with D3.js and React Hooks (Part 1). Medium. https://medium.com/stationfive/how-to-create-a-pie-chart-with-d3-js-and-react-hooks-part-1-81bcd7f39b32
+7. Colt Steele. (2020, May 7). Beginner’s Guide to React w/ Hooks (2020) Free Course [Video]. YouTube. https://www.youtube.com/watch?v=9U3IhLAnSxM&ab_channel=ColtSteele
+8. Gowtham, S. (2019, December 20). How to Fetch Data using React hooks. Reactgo. https://reactgo.com/fetch-data-react-hooks/
+9. Traversy Media. (2019, November 22). React Suspense Introduction (Data Fetching) [Video]. YouTube. https://www.youtube.com/watch?v=NTDJ-NQ32_E&ab_channel=TraversyMedia
+10. Shakil. (2019, August 9). Manifest: Line: 1, column: 1, Syntax error on Chrome browser [Manifest error]. Stack Overflow. https://stackoverflow.com/questions/57423244/manifest-line-1-column-1-syntax-error-on-chrome-browser
+11. Code Drip by Aaron Jack. (2019, December 18). Learn REACT JS in just 5 MINUTES (2020) [Video]. YouTube. https://www.youtube.com/watch?v=MRIMT0xPXFI&ab_channel=CodeDripbyAaronJack
+12. Ben Awad. (2018, October 28). Fetching Data from an API with React Hooks useEffect [Video]. YouTube. https://www.youtube.com/watch?v=k0WnY0Hqe5c&ab_channel=BenAwad
+13.
 
 ## Illustrations:
+
 1. freebie supply. (n.d.). Volkskrant Logo [Illustratie]. Volkskrant Logo PNG Transparent & SVG Vector - Freebie Supply. https://freebiesupply.com/logos/volkskrant-logo/
 2. freebie supply. (n.d.-a). React Logo [Illustratie]. React Logo PNG Transparent & SVG Vector - Freebie Supply. https://freebiesupply.com/logos/react-logo/
 3. freebie supply. (n.d.-c). VUE Logo [Illustratie]. VUE Logo PNG Transparent & SVG Vector - Freebie Supply. https://freebiesupply.com/logos/vue-logo/
 4. Roberto Huertas, R. & icon icons. (n.d.). File, type, svelte Free Icon [Illustratie]. File, Type, Svelte Free Icon of Vscode. https://icon-icons.com/icon/file-type-svelte/130137
 
 <!--
-https://www.youtube.com/watch?v=9U3IhLAnSxM&ab_channel=ColtSteele
-// Voor het leren van React ( video hooks react beginners guide )
-
-https://reactgo.com/fetch-data-react-hooks/
-// Voor het fetchen van een dataset binnen React ( met useState etc. )
-
 https://eenvandaag.avrotros.nl/item/leuk-die-elektrische-autos-maar-als-iedereen-tegelijk-oplaadt-is-binnenkort-onze-stroom-op/
 // Artikel elektrisch rijden
 
 https://www.cbs.nl/nl-nl/nieuws/2019/19/aantal-volledig-elektrische-auto-s-verdubbeld
 // Eventuele dataset van cbs voor het aantal elektrische auto's in eerdere jaren
-
-https://www.youtube.com/watch?v=NTDJ-NQ32_E&ab_channel=TraversyMedia
-// Video voor het fetchen van data in React
 
 https://www.bitnative.com/2020/07/06/four-ways-to-fetch-data-in-react/
 // 4 manieren om data te fetchen in React
@@ -107,12 +106,6 @@ https://www.robinwieruch.de/react-event-handler
 https://upmostly.com/tutorials/react-onhover-event-handling-with-examples
 // Onhover event in React
 
-https://stackoverflow.com/questions/57423244/manifest-line-1-column-1-syntax-error-on-chrome-browser
-// Voor de error die ik kreeg omdat ik manifest file verwijderd had
-
-https://bradfrost.com/blog/post/atomic-web-design/#templates
-// Link voor Atomic Web Design Structuur
-
 https://bl.ocks.org/d3noob/180287b6623496dbb5ac4b048813af52
 // Misschien nog handig voor tooltip maken
 
@@ -140,9 +133,6 @@ https://www.youtube.com/watch?v=j4VI47GlmGA&t=784s&ab_channel=CurranKelleher
 https://sjorswijsman.github.io/frontend-data/
 // Sjors Wijsman zijn frontend-data < als inspiratie
 
-https://freesvg.org/country-road-vector-image
-// svg file, misschien leuk om toe te voegen aan ontwerp
-
 https://medium.com/better-programming/create-a-tooltip-component-using-react-hooks-cb9fd00a2ff0
 // Hoe ik nog een tooltip kan maken in React hooks
 
@@ -168,9 +158,6 @@ https://www.natuurenmilieu.nl/elektrisch-rijden/
 https://github.com/benawad/react-hooks-examples/blob/2_api_useEffect/src/App.js
 // Eerste keer data fetchen geprobeerd aan de hand van dit voorbeeld
 
-https://www.youtube.com/watch?v=k0WnY0Hqe5c&ab_channel=BenAwad
-// Eerste keer data fetchen geprobeerd aan de hand van dit voorbeeld
-
 https://programmingwithmosh.com/javascript/react-lifecycle-methods/#:~:text=What%20are%20React%20lifecycle%20methods,birth%2C%20growth%2C%20and%20death.
 // Informatie voor lifecycle methods in wiki
 
@@ -191,8 +178,6 @@ https://medium.com/javascript-in-plain-english/implementing-useref-in-react-7329
  -->
 
  <!-- 
- https://www.youtube.com/watch?v=9U3IhLAnSxM&ab_channel=ColtSteele
- https://www.youtube.com/watch?v=MRIMT0xPXFI&ab_channel=CodeDripbyAaronJack
  https://github.com/veerleprins/frontend-applications/commit/b6ba55dba918de6eb76f130808e7537ccf781c34
  https://www.freecodecamp.org/news/npm-vs-npx-whats-the-difference/
  https://www.freecodecamp.org/news/install-react-with-create-react-app/
