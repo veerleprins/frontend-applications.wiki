@@ -4,6 +4,11 @@ There are several libraries that can be used to make graphs in javascript. For t
 
 During the course [frontend data](https://github.com/veerleprins/frontend-data/) we already worked with D3 with vanilla javascript. Now the intention was to use this in combination with the chosen framework. So in my case **React**.
 
+Jump to:
+
+- [Install D3 within React](https://github.com/veerleprins/frontend-applications/wiki/Using-D3-in-React#install-d3-within-react)
+- [Creating a bar chart](https://github.com/veerleprins/frontend-applications/wiki/Using-D3-in-React#creating-a-bar-chart)
+
 ## Install D3 within react
 
 To load D3 via React I started by searching online for the best way to do this. I already knew that I didn't want to load D3 as a script tag and started looking for another solution. So I ended up on a site where D3 is downloaded via npm ([Source](https://www.freecodecamp.org/news/how-to-get-started-with-d3-and-react-c7da74a5bd9f/)). I installed D3 by typing the following into my console:
@@ -139,62 +144,43 @@ export const AxisLeft = ({ yScale, innerWidth, tickFormat }) =>
 
 ```javascript
 // Bars component:
-export const Bars = ({ data, yScale, xScale, xValue, yValue, innerHeight }) => {
-  return (
-    <>
-      {data.map((d) => (
-        <rect
-          key={xValue(d)}
-          className="bars"
-          cursor="pointer"
-          x={xScale(xValue(d))}
-          y={yScale(yValue(d))}
-          height={innerHeight - yScale(yValue(d))}
-          width={xScale.bandwidth()}
-          onClick={() => {
-            console.log(xValue(d), yValue(d));
-          }}
-        />
-      ))}
-    </>
-  );
-};
+export const Bars = ({ data, yScale, xScale, xValue, yValue }) =>
+  data.map((d) => (
+    <rect
+      key={yValue(d)}
+      x={0}
+      y={yScale(yValue(d))}
+      width={xScale(xValue(d))}
+      height={yScale.bandwidth()}
+    />
+  ));
 ```
 
 I put these components in my folder 'atoms' and in my App component I called these three components and gave the props:
 
 ```javascript
-import { AxisBottom } from './Components/Atoms/AxisBottom';
-import { AxisLeft } from './Components/Atoms/AxisLeft';
-import { Bars } from './Components/Atoms/Bars';
+// Importing the components:
+import { AxisBottom } from "./Components/Atoms/AxisBottom";
+import { AxisLeft } from "./Components/Atoms/AxisLeft";
+import { Bars } from "./Components/Atoms/Bars";
+```
 
-function App () {
-  const xValue = d => d.value;
-  const yValue = d => d.brand;
-
-  const yScale = scaleBand()
-    .domain(electric.map(yValue))
-    .range([0, innerHeight]);
-
-  const xScale = scaleLinear()
-    .domain([0, max(electric, xValue)])
-    .range([0, innerWidth]);
-
-  return <div className="App">
-    <svg width={width} height={height}>
-      <g transform={`translate(${margin.left}, ${margin.top})`}>
-        <AxisBottom xScale={xScale} innerHeight={innerHeight}/>
-        <AxisLeft yScale={yScale} />
-        <Bars
-          data={electric}
-          xScale={xScale}
-          yScale={yScale}
-          xValue={xValue}
-          yValue={yValue}
-        />
-        </g>
-    </svg>
-}
+```javascript
+// The JSX piece in my App component where the three components
+// are called and the props are passed:
+<svg width={width} height={height}>
+  <g transform={`translate(${margin.left}, ${margin.top})`}>
+    <AxisBottom xScale={xScale} innerHeight={innerHeight} />
+    <AxisLeft yScale={yScale} />
+    <Bars
+      data={electric}
+      xScale={xScale}
+      yScale={yScale}
+      xValue={xValue}
+      yValue={yValue}
+    />
+  </g>
+</svg>
 ```
 
 Then my first visualization was ready.
