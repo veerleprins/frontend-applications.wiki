@@ -44,6 +44,7 @@ Jump to:
 25. React. (n.d.-c). Introducing Hooks –. Retrieved 27 December 2020, from https://reactjs.org/docs/hooks-intro.html
 26. React. (n.d.-h). Using the State Hook –. Retrieved 27 December 2020, from https://reactjs.org/docs/hooks-state.html
 27. React. (n.d.-h). Using the Effect Hook –. Retrieved 27 December 2020, from https://reactjs.org/docs/hooks-effect.html
+28. de Souza, A. R. X. (2016). GitHub. Gist. https://gist.github.com/rxaviers/7360908
 <!-- Vanaf hier getting started -->
 
 #### Code:
@@ -60,39 +61,43 @@ Jump to:
 10. Shakil. (2019, August 9). Manifest: Line: 1, column: 1, Syntax error on Chrome browser [Manifest error]. Stack Overflow. https://stackoverflow.com/questions/57423244/manifest-line-1-column-1-syntax-error-on-chrome-browser
 11. Code Drip by Aaron Jack. (2019, December 18). Learn REACT JS in just 5 MINUTES (2020) [Video]. YouTube. https://www.youtube.com/watch?v=MRIMT0xPXFI&ab_channel=CodeDripbyAaronJack
 12. Ben Awad. (2018, October 28). Fetching Data from an API with React Hooks useEffect [Video]. YouTube. https://www.youtube.com/watch?v=k0WnY0Hqe5c&ab_channel=BenAwad
-13.
+13. Pop, A. (2020, November 13). Correctly handling async/await in React components. DEV Community. https://dev.to/alexandrudanpop/correctly-handling-async-await-in-react-components-4h74
+14. FrontendTips. (2020, August 12). Pie chart using d3 library #d3js [Video]. YouTube. https://www.youtube.com/watch?v=lnXf1mpFGb8&ab_channel=FrontendTips
+15. GeeksforGeeks. (2020, August 31). D3.js arc.centroid() Function. https://www.geeksforgeeks.org/d3-js-arc-centroid-function/
+16. Holtz, Y. (n.d.). Pie chart with annotation in d3.js. D3.Js Graph Gallery. Retrieved 23 December 2020, from https://www.d3-graph-gallery.com/graph/pie_annotation.html
+17. CurranKelleher. (2020, September 22). Datavis 2020 Episode 31 - Scatter Plot with Menus [Video]. YouTube. https://www.youtube.com/watch?v=j4VI47GlmGA&t=784s&ab_channel=CurranKelleher
+18. TutorialsTeacher. (n.d.). Piecharts with D3. Retrieved 23 December 2020, from https://www.tutorialsteacher.com/d3js/create-pie-chart-using-d3js
+19. Dib, F. (n.d.). Online regex tester and debugger: PHP, PCRE, Python, Golang and JavaScript. Regular Expressions 101. Retrieved 30 November 2020, from https://regex101.com/
+20. Awad, B. (2018, October 18). benawad/react-hooks-examples. GitHub. https://github.com/benawad/react-hooks-examples/blob/2_api_useEffect/src/App.js
+21. Kantor, I. (n.d.). Conditional branching: if, ‘?’ Javascript.Info. Retrieved 30 November 2020, from https://javascript.info/ifelse
 
 ## Illustrations:
 
-1. freebie supply. (n.d.). Volkskrant Logo [Illustratie]. Volkskrant Logo PNG Transparent & SVG Vector - Freebie Supply. https://freebiesupply.com/logos/volkskrant-logo/
-2. freebie supply. (n.d.-a). React Logo [Illustratie]. React Logo PNG Transparent & SVG Vector - Freebie Supply. https://freebiesupply.com/logos/react-logo/
-3. freebie supply. (n.d.-c). VUE Logo [Illustratie]. VUE Logo PNG Transparent & SVG Vector - Freebie Supply. https://freebiesupply.com/logos/vue-logo/
-4. Roberto Huertas, R. & icon icons. (n.d.). File, type, svelte Free Icon [Illustratie]. File, Type, Svelte Free Icon of Vscode. https://icon-icons.com/icon/file-type-svelte/130137
+1. freebie supply. (n.d.). Volkskrant Logo [Illustration]. Volkskrant Logo PNG Transparent & SVG Vector - Freebie Supply. https://freebiesupply.com/logos/volkskrant-logo/
+2. freebie supply. (n.d.-a). React Logo [Illustration]. React Logo PNG Transparent & SVG Vector - Freebie Supply. https://freebiesupply.com/logos/react-logo/
+3. freebie supply. (n.d.-c). VUE Logo [Illustration]. VUE Logo PNG Transparent & SVG Vector - Freebie Supply. https://freebiesupply.com/logos/vue-logo/
+4. Roberto Huertas, R. & icon icons. (n.d.). File, type, svelte Free Icon [Illustration]. File, Type, Svelte Free Icon of Vscode. https://icon-icons.com/icon/file-type-svelte/130137
 
 <!--
-https://eenvandaag.avrotros.nl/item/leuk-die-elektrische-autos-maar-als-iedereen-tegelijk-oplaadt-is-binnenkort-onze-stroom-op/
-// Artikel elektrisch rijden
+______INSPIRATION:______
 
-https://www.cbs.nl/nl-nl/nieuws/2019/19/aantal-volledig-elektrische-auto-s-verdubbeld
-// Eventuele dataset van cbs voor het aantal elektrische auto's in eerdere jaren
-
-https://www.bitnative.com/2020/07/06/four-ways-to-fetch-data-in-react/
-// 4 manieren om data te fetchen in React
-
-https://dev.to/alexandrudanpop/correctly-handling-async-await-in-react-components-4h74
-// Fetching data in React d.m.v. Async await
-
-https://medium.com/@shivamkumar19/react-fetch-data-e19c37736950
-// Fetching data in React
-
-https://www.robinwieruch.de/react-pass-props-to-component
-// Hoe gebruik je props in React & Wat zijn props
+https://github.com/joordy/frontend-applications/blob/6e7edd77b829d0ad6b692eaa940f6c53d357bcbe/src/modules/helpers/utils.js#L70
+[^()]*(?=\() .replace(, '') Replacen van tekst zodat je alleen stadsnaam overhoud.
 
 https://jshakespeare.com/simple-count-up-number-animation-javascript-react/
 // Leuke animatie om cijfers te laten optellen (die Jordy heeft gestuurd)
 
-https://github.com/react-d3/react-d3-map
-// Een d3 map maken met behulp van npm package, misschien nog gebruiken
+https://www.volkskrant.nl/kijkverder/t/de-beste-elektrische-autos/?referrer=https%3A%2F%2Fwww.google.com%2F#/
+// Voorbeeld visualisatie Volkskrant
+
+https://sjorswijsman.github.io/frontend-data/
+// Sjors Wijsman zijn frontend-data < als inspiratie
+
+https://www.youtube.com/watch?v=SOnMln3W0U8
+// Filmpje handig nog voor Local Storage
+
+https://www.youtube.com/watch?v=dxUyI2wfYSI&t=383s&ab_channel=TheMuratorium
+// Filmpje misschien nog handig voor inzoomen op de map
 
 https://mappingwithd3.com/tutorials/basics/tooltip/
 // Hoe ik een tooltip kan maken met d3 en events (mouseOver etc.)
@@ -109,125 +114,10 @@ https://upmostly.com/tutorials/react-onhover-event-handling-with-examples
 https://bl.ocks.org/d3noob/180287b6623496dbb5ac4b048813af52
 // Misschien nog handig voor tooltip maken
 
-https://www.youtube.com/watch?v=dxUyI2wfYSI&t=383s&ab_channel=TheMuratorium
-// Filmpje misschien nog handig voor inzoomen op de map
-
-https://dmitripavlutin.com/react-useeffect-explanation/
-// Extra uitleg over useEffect() hook in React
-
-https://www.youtube.com/watch?v=SOnMln3W0U8
-// Filmpje handig nog voor Local Storage
-
-https://gist.github.com/rxaviers/7360908
-// Emojis voor markdown files
-
-https://skillcrush.com/blog/what-is-a-javascript-framework/
-// Uitleg over wat een framework is en hoe het werkt
-
-https://vizhub.com/Razpudding/0c7b96d6d24c4a16a3e31eb3df9eb1e6?edit=files&file=CirclePlot.js&line
-// Laurens zijn code voor React Hooks en D3 visualisatie
-
-https://www.youtube.com/watch?v=j4VI47GlmGA&t=784s&ab_channel=CurranKelleher
-// Curran Kelleher filmpjes React en d3
-
-https://sjorswijsman.github.io/frontend-data/
-// Sjors Wijsman zijn frontend-data < als inspiratie
-
 https://medium.com/better-programming/create-a-tooltip-component-using-react-hooks-cb9fd00a2ff0
 // Hoe ik nog een tooltip kan maken in React hooks
-
-https://regex101.com/
-https://github.com/joordy/frontend-applications/blob/6e7edd77b829d0ad6b692eaa940f6c53d357bcbe/src/modules/helpers/utils.js#L70
-[^()]*(?=\() .replace(, '') Replacen van tekst zodat je alleen stadsnaam overhoud.
-
-https://javascript.info/ifelse
-// Hoe je if else statements korter kunt opschrijven
-
-https://www.auto.nl/blog/elektrisch-rijden-voordelen-nadelen
-// Voor- en Nadelen van Elektrisch rijden
-
-https://www.volkskrant.nl/kijkverder/t/de-beste-elektrische-autos/?referrer=https%3A%2F%2Fwww.google.com%2F#/
-// Voorbeeld visualisatie Volkskrant
-
-https://zerauto.nl/elektrische-auto-van-toen-hoe-het-begon/
-// Toen en nu: Elektrisch rijden
-
-https://www.natuurenmilieu.nl/elektrisch-rijden/
-// Informatie elektrisch rijden in concept
-
-https://github.com/benawad/react-hooks-examples/blob/2_api_useEffect/src/App.js
-// Eerste keer data fetchen geprobeerd aan de hand van dit voorbeeld
-
-https://programmingwithmosh.com/javascript/react-lifecycle-methods/#:~:text=What%20are%20React%20lifecycle%20methods,birth%2C%20growth%2C%20and%20death.
-// Informatie voor lifecycle methods in wiki
-
-https://medium.com/wesionary-team/react-functional-components-vs-class-components-86a2d2821a22
-// Verschil react hooks vs. class
-
-https://www.freecodecamp.org/news/react-components-jsx-props-for-beginners/
-// Hoe ik begon met react
-
-https://www.monterail.com/blog/vue-vs-react-2020#:~:text=One%20of%20the%20biggest%20differences,the%20view%20layer%20is%20built.&text=In%20React%2C%20on%20the%20other,how%20to%20create%20Web%20applications.
-// Vue vs. React
-
-https://medium.com/better-programming/react-hooks-vs-classes-add2676a32f2
-// React Hooks vs. Classes
-
-https://medium.com/javascript-in-plain-english/implementing-useref-in-react-732908aa1998
-// UseRef in React
  -->
 
- <!-- 
- https://github.com/veerleprins/frontend-applications/commit/b6ba55dba918de6eb76f130808e7537ccf781c34
- https://www.freecodecamp.org/news/npm-vs-npx-whats-the-difference/
- https://www.freecodecamp.org/news/install-react-with-create-react-app/
-  -->
-
-  <!-- https://medium.com/@Roli_Dori/svelte-js-two-way-binding-ded98a89af1c -->
-
-  <!-- 
-  https://blog.teamtreehouse.com/use-html5-sectioning-elements
-  http://bl.ocks.org/dbuezas/9306799
-  https://www.tutorialsteacher.com/d3js/create-pie-chart-using-d3js
-  https://www.tutorialsteacher.com/codeeditor?cid=d3-50
-
-  https://www.d3-graph-gallery.com/graph/pie_annotation.html
-
-  https://vizhub.com/veerleprins/4691ac36cd154fcd832c77679055a7dc?edit=files&file=index.js&line
-
-  https://www.youtube.com/watch?v=lnXf1mpFGb8&ab_channel=FrontendTips
-
-  https://www.geeksforgeeks.org/d3-js-arc-centroid-function/
-
-  https://www.smashingmagazine.com/2020/04/react-hooks-best-practices/
-
-  https://medium.com/weekly-webtips/making-components-the-basic-ingredients-of-class-and-functional-components-in-react-21dd5c61efb6
-
-  https://medium.com/how-to-react/react-life-cycle-methods-with-examples-2bdb7465332b
-
-  https://medium.com/habilelabs/what-are-component-lifecycle-methods-in-react-js-5269aaa37046
-
-  https://medium.com/better-programming/react-component-lifecycle-methods-with-react-hooks-efcd04987805
-
-  https://medium.com/swlh/react-hook-a-guide-to-learning-useeffect-11687e777aeb
-
-  https://tkssharma.gitbook.io/react-training/day-02/constructor-or-lifecycle
-
-  https://www.tutorialandexample.com/react-constructors/
-
-  https://medium.com/how-to-react/react-life-cycle-methods-with-examples-2bdb7465332b
-
-  https://medium.com/better-programming/react-component-lifecycle-methods-with-react-hooks-efcd04987805
-
-  https://www.jquery-az.com/react-component-lifecycle/#componentDidMount
-
-  https://linguinecode.com/post/react-componentdidupdate-vs-useeffect
-
-  https://thoughtsandstuff.com/componentwillunmount-functional-components-react/
-
-  https://dev.to/cesareferrari/how-to-use-componentdidupdate-in-react-30en
-
-  https://www.mindk.com/blog/react-vs-vue/
-
-  https://www.clickittech.com/developer/benefits-of-react/
-   -->
+<!--
+https://medium.com/how-to-react/react-life-cycle-methods-with-examples-2bdb7465332b
+-->
