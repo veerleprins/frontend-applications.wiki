@@ -70,6 +70,8 @@ Jump to:
 19. Dib, F. (n.d.). Online regex tester and debugger: PHP, PCRE, Python, Golang and JavaScript. Regular Expressions 101. Retrieved 30 November 2020, from https://regex101.com/
 20. Awad, B. (2018, October 18). benawad/react-hooks-examples. GitHub. https://github.com/benawad/react-hooks-examples/blob/2_api_useEffect/src/App.js
 21. Kantor, I. (n.d.). Conditional branching: if, ‘?’ Javascript.Info. Retrieved 30 November 2020, from https://javascript.info/ifelse
+22. Alpert, S. [sophie-alpert]. (2013, December 4). How to access custom attributes from event object in React? [Forumpost]. Stack Overflow. https://stackoverflow.com/questions/20377837/how-to-access-custom-attributes-from-event-object-in-react
+23. Isiaka, A. (2020, November 19). A Thoughtful Way To Use React’s useRef() Hook. Smashing Magazine. https://www.smashingmagazine.com/2020/11/react-useref-hook/
 
 ## Illustrations:
 
@@ -81,35 +83,15 @@ Jump to:
 <!--
 ______INSPIRATION:______
 
-https://github.com/joordy/frontend-applications/blob/6e7edd77b829d0ad6b692eaa940f6c53d357bcbe/src/modules/helpers/utils.js#L70
-[^()]*(?=\() .replace(, '') Replacen van tekst zodat je alleen stadsnaam overhoud.
-
 https://jshakespeare.com/simple-count-up-number-animation-javascript-react/
 // Leuke animatie om cijfers te laten optellen (die Jordy heeft gestuurd)
-
-https://www.volkskrant.nl/kijkverder/t/de-beste-elektrische-autos/?referrer=https%3A%2F%2Fwww.google.com%2F#/
-// Voorbeeld visualisatie Volkskrant
 
 https://sjorswijsman.github.io/frontend-data/
 // Sjors Wijsman zijn frontend-data < als inspiratie
 
-https://www.youtube.com/watch?v=SOnMln3W0U8
-// Filmpje handig nog voor Local Storage
-
 https://www.youtube.com/watch?v=dxUyI2wfYSI&t=383s&ab_channel=TheMuratorium
 // Filmpje misschien nog handig voor inzoomen op de map
 
-https://mappingwithd3.com/tutorials/basics/tooltip/
-// Hoe ik een tooltip kan maken met d3 en events (mouseOver etc.)
-
-https://www.pluralsight.com/guides/create-tooltips-in-d3js
-// Hoe ik een tooltip kan maken in d3
-
-https://www.robinwieruch.de/react-event-handler
-// Hoe je events kunt gebruiken binnen React
-
-https://upmostly.com/tutorials/react-onhover-event-handling-with-examples
-// Onhover event in React
 
 https://bl.ocks.org/d3noob/180287b6623496dbb5ac4b048813af52
 // Misschien nog handig voor tooltip maken
